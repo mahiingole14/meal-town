@@ -1,0 +1,310 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fresh Bites | Meal Town</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F8F8F2;
+    color:#71806B;
+}
+
+header{
+    background:#E7EDE3;
+    text-align:center;
+    padding:22px;
+    border-bottom:1px solid #C7D2BE;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    color:#71856C;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:7px;
+    color:#97A28E;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#73816D;
+    margin:10px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#C48F9A;
+}
+
+.hero{
+    text-align:center;
+    padding:75px 20px;
+    background:linear-gradient(135deg,#E7EEE4,#E4EFF3,#F5E8E9);
+}
+
+.tag{
+    color:#B19A6B;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:18px;
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    color:#71856C;
+}
+
+.hero p{
+    margin-top:18px;
+    font-size:14px;
+    line-height:2;
+    color:#8D9A87;
+}
+
+.btn{
+    display:inline-block;
+    background:#8A9B82;
+    color:white;
+    text-decoration:none;
+    padding:13px 28px;
+    border-radius:30px;
+    font-size:13px;
+    margin-top:25px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#687B62;
+    transform:translateY(-3px);
+}
+
+.menu{
+    padding:65px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    color:#74856D;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:13px;
+    margin:12px 0 40px;
+    color:#A0AA97;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border:1px solid #E0E7DB;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px #BECAB855;
+}
+
+.emoji{
+    font-size:38px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:#788A71;
+    margin:15px 0 8px;
+}
+
+.card p{
+    font-size:12px;
+    color:#9AA193;
+    line-height:1.9;
+}
+
+.price{
+    display:block;
+    margin-top:17px;
+    color:#B39A67;
+    font-size:19px;
+    font-weight:500;
+}
+
+.special{
+    background:#E9EFE5;
+    padding:55px 20px;
+    text-align:center;
+}
+
+.special h2{
+    font-family:'Playfair Display',serif;
+    font-size:33px;
+    color:#72836B;
+}
+
+.special p{
+    margin-top:15px;
+    font-size:13px;
+    line-height:2;
+    color:#909B88;
+}
+
+hr{
+    width:65px;
+    margin:22px auto;
+    border:0;
+    border-top:1px solid #C5A76D;
+}
+
+footer{
+    background:#71806B;
+    text-align:center;
+    padding:30px 15px;
+    color:#FBF8F1;
+    font-size:12px;
+    line-height:2.2;
+}
+
+footer a{
+    color:#F1D5D9;
+    text-decoration:none;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:35px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Meal Town ♡</h1>
+    <p>A LITTLE TOWN FULL OF BIG CRAVINGS</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">FRESH • HEALTHY • FEEL GOOD</div>
+    <h2>Welcome to Fresh Bites 🌿</h2>
+
+    <p>
+        Fresh flavours, colourful plates, happier days.<br>
+        Your little garden-inspired café in Meal Town.
+    </p>
+
+    <a href="#menu" class="btn">Explore Our Menu ↓</a>
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Fresh From Our Kitchen</h2>
+    <p class="subtitle">Eat fresh, feel lovely, live beautifully. ♡</p>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <div class="emoji">🥗</div>
+            <h3>Caesar Salad</h3>
+            <p>Crisp lettuce, crunchy croutons, creamy dressing and a sprinkle of parmesan.</p>
+            <span class="price">₹179</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥑</div>
+            <h3>Buddha Bowl</h3>
+            <p>A colourful bowl of wholesome grains, veggies, greens and delicious healthy toppings.</p>
+            <span class="price">₹199</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧀</div>
+            <h3>Paneer Bowl</h3>
+            <p>Fresh paneer, colourful vegetables and flavourful grains in one satisfying bowl.</p>
+            <span class="price">₹219</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍞</div>
+            <h3>Avocado Toast</h3>
+            <p>Golden toasted bread topped with creamy avocado, herbs and a pinch of seasoning.</p>
+            <span class="price">₹179</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍓</div>
+            <h3>Fruit Bowl</h3>
+            <p>A refreshing mix of seasonal fruits, naturally sweet and beautifully colourful.</p>
+            <span class="price">₹129</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="special">
+    <h2>A Fresh Little Start ✧</h2>
+    <hr>
+    <p>
+        Nourish yourself, take a breath and enjoy the little things.<br>
+        Happiness tastes even better when it's fresh.
+    </p>
+
+    <a href="index.html#payment" class="btn">Proceed to Payment ♡</a>
+</section>
+
+<footer>
+    <p>♡ Fresh Bites · Meal Town ♡</p>
+    <p>Fresh plates, peaceful moments, happy hearts.</p>
+    <p><a href="index.html">← Back to Meal Town</a></p>
+    <p>✧ Made with love in Meal Town ✧</p>
+</footer>
+
+</body>
+</html>
+```

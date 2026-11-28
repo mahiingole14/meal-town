@@ -1,0 +1,550 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Meal Town ♡</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;600;700&display=swap');
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{
+ margin:0;
+ background:#fff3f6;
+ color:#554b45;
+ font-family:'Poppins',sans-serif;
+}
+
+header{
+ background:#f2dce4;
+ padding:18px 5%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ border-bottom:2px solid #c5a56b;
+}
+
+.logo{
+ font:700 29px 'Playfair Display',serif;
+ color:#a7607b;
+}
+
+nav a{
+ text-decoration:none;
+ color:#657a64;
+ margin:10px;
+ font-size:14px;
+ font-weight:500;
+}
+
+nav a:hover{color:#b46b88}
+
+.hero{
+ text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(135deg,#f9e4eb,#dcecf5,#e6eddf);
+}
+
+.hero h1{
+ font:700 55px 'Playfair Display',serif;
+ color:#a7607b;
+}
+
+.hero p{line-height:1.9}
+
+.btn{
+ display:inline-block;
+ padding:12px 25px;
+ margin:8px;
+ background:#b77b91;
+ color:white;
+ text-decoration:none;
+ border-radius:30px;
+ border:none;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.btn:hover{transform:translateY(-3px);background:#71856d}
+
+.green-btn{background:#71856d}
+.green-btn:hover{background:#586a54}
+
+section{padding:50px 7%;text-align:center}
+
+h2{
+ font:600 34px 'Playfair Display',serif;
+ color:#a7607b;
+}
+
+h3{font-family:'Playfair Display',serif}
+
+.gold{color:#bc9b58}
+
+.town-image{
+ width:90%;
+ max-width:1100px;
+ margin:25px auto;
+ display:block;
+ border-radius:22px;
+ border:5px solid #efd5df;
+ box-shadow:0 8px 25px #bda3aa55;
+}
+
+.about{
+ background:#e9efdf;
+ line-height:1.9;
+}
+
+.food{
+ background:#fff8ef;
+}
+
+.food-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+
+.food-card{
+ background:#fff;
+ border-radius:18px;
+ padding:22px;
+ border:1px solid #ead8cf;
+ box-shadow:0 5px 15px #b8a99a22;
+ transition:.3s;
+}
+
+.food-card:nth-child(4n+1){background:#f9e6ed}
+.food-card:nth-child(4n+2){background:#e4eff7}
+.food-card:nth-child(4n+3){background:#e9efdf}
+.food-card:nth-child(4n+4){background:#f3e8d7}
+
+.food-card:hover{
+ transform:translateY(-6px);
+ box-shadow:0 10px 20px #a58d8d33;
+}
+
+.food-card h3{color:#657a64}
+
+.food-card p{
+ font-size:14px;
+ line-height:1.8;
+}
+
+.menu-btn{
+ display:inline-block;
+ color:#fff;
+ background:#71856d;
+ padding:9px 18px;
+ border-radius:25px;
+ text-decoration:none;
+ font-size:13px;
+}
+
+.menu-btn:hover{background:#a7607b}
+
+.stats{
+ background:#dcecf5;
+}
+
+.stat-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+ gap:18px;
+}
+
+.stat{
+ padding:22px;
+ background:#fff9;
+ border-radius:18px;
+}
+
+.stat h3{
+ color:#71856d;
+ font-size:27px;
+}
+
+.photo{
+ background:#f3e4e9;
+}
+
+.photo-box{
+ max-width:850px;
+ margin:auto;
+ background:#fff9f7;
+ border-radius:25px;
+ padding:28px;
+ box-shadow:0 8px 25px #b89da833;
+}
+
+.photo-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+
+input,select,textarea{
+ width:100%;
+ padding:12px;
+ margin:7px 0;
+ border:1px solid #d9c8bd;
+ border-radius:10px;
+ font-family:'Poppins',sans-serif;
+ background:#fff;
+}
+
+.payment{
+ background:#e4eddf;
+}
+
+.payment-box{
+ max-width:700px;
+ margin:auto;
+ background:#fff;
+ padding:25px;
+ border-radius:22px;
+}
+
+.payment-options{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+ gap:12px;
+ margin:20px 0;
+}
+
+.pay{
+ background:#f7e8ed;
+ padding:18px;
+ border-radius:14px;
+}
+
+.reviews{background:#e9e1f3}
+
+.review-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:15px;
+}
+
+.review{
+ padding:20px;
+ background:#fff;
+ border-radius:15px;
+}
+
+.contact{background:#f7e9d8}
+
+footer{
+ background:#647760;
+ color:#fff;
+ text-align:center;
+ padding:30px;
+}
+
+footer a{color:#f7dce6;text-decoration:none}
+
+hr{
+ border:0;
+ border-top:1px solid #c5a56b;
+ width:60%;
+ margin:25px auto;
+}
+
+@media(max-width:700px){
+ header{justify-content:center;text-align:center}
+ nav{margin-top:15px}
+ nav a{display:inline-block}
+ .hero h1{font-size:38px}
+ .photo-grid{grid-template-columns:1fr}
+ section{padding:35px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">♡ MEAL TOWN</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#food">Food Courts</a>
+<a href="#photobooth">Photo Booth</a>
+<a href="#payment">Payment</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+<p class="gold">✦ A LITTLE FOOD • A LOT OF LOVE ✦</p>
+<h1>Welcome to Meal Town ♡</h1>
+<p>Where good food meets beautiful moments.<br>
+Come hungry, leave happy.</p>
+<a class="btn" href="#food">Explore Food Street</a>
+<a class="btn green-btn" href="#photobooth">Capture a Memory</a>
+</div>
+
+<!-- IMAGE -->
+
+<div style="text-align:center;background:#f9e6ed;padding:25px">
+<img src="mealtown-image.png" class="town-image" alt="The beautiful pastel Meal Town food street">
+<h3 style="color:#71856d">Your favourite little food destination.</h3>
+<p class="gold">♡ Eat • Enjoy • Repeat ♡</p>
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+<h2>Our Little World</h2>
+<p>Welcome to Meal Town, a destination where every craving finds its home.<br>
+Explore unique food corners, discover your favourite flavours,<br>
+and create memories worth keeping.</p>
+<p class="gold">10 food courts • Countless flavours • Endless memories</p>
+</section>
+
+<!-- FOOD COURTS -->
+
+<section class="food" id="food">
+<h2>Explore Our Food Courts</h2>
+<p>Ten destinations. Ten different moods. One delicious town.</p>
+
+<div class="food-grid">
+
+<div class="food-card">
+<h3>🍕 Pizza Palace</h3>
+<p>Cheesy, oven-fresh slices and irresistible Italian flavours.</p>
+<a class="menu-btn" href="pizza.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🍔 Burger Barn</h3>
+<p>Juicy burgers, crispy fries and big comfort bites.</p>
+<a class="menu-btn" href="burger.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🍜 Noodle Nest</h3>
+<p>Warm bowls, Asian flavours and noodles worth craving.</p>
+<a class="menu-btn" href="noodles.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🌮 Taco Town</h3>
+<p>A colourful corner of Mexican flavours and cheesy treats.</p>
+<a class="menu-btn" href="tacos.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🍰 Dessert Dreams</h3>
+<p>Chocolate, cake and desserts that feel like magic.</p>
+<a class="menu-btn" href="desserts.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>☕ Coffee Cabin</h3>
+<p>Slow moments, warm coffee and lovely conversations.</p>
+<a class="menu-btn" href="coffee.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🥗 Fresh Bites</h3>
+<p>Fresh, vibrant and delicious food for lighter cravings.</p>
+<a class="menu-btn" href="freshbites.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🧁 Sweet Treats</h3>
+<p>Bakery favourites, pretty pastries and little indulgences.</p>
+<a class="menu-btn" href="sweets.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🍵 Chai Junction</h3>
+<p>Chai, snacks and the comfort of familiar flavours.</p>
+<a class="menu-btn" href="chai.html">View Menu →</a>
+</div>
+
+<div class="food-card">
+<h3>🍛 Spice Corner</h3>
+<p>Indian favourites served with warmth and spice.</p>
+<a class="menu-btn" href="spice.html">View Menu →</a>
+</div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="stats">
+<h2>The Meal Town Experience</h2>
+
+<div class="stat-grid">
+<div class="stat">
+<h3>10</h3>
+<p>Unique Food Courts</p>
+</div>
+
+<div class="stat">
+<h3>50+</h3>
+<p>Delicious Dishes</p>
+</div>
+
+<div class="stat">
+<h3>∞</h3>
+<p>Beautiful Memories</p>
+</div>
+</div>
+</section>
+
+<!-- PHOTO BOOTH -->
+
+<section class="photo" id="photobooth">
+<h2>Meal Town Photo Studio ♡</h2>
+<p>Collect moments, not just memories.</p>
+
+<div class="photo-box">
+<h3>Reserve Your Photo Booth Session</h3>
+<p>Choose your vibe and make your visit unforgettable.</p>
+
+<div class="photo-grid">
+<div>
+<h4>Classic Booth</h4>
+<p>₹199 • Timeless pictures</p>
+</div>
+
+<div>
+<h4>Polaroid Session</h4>
+<p>₹299 • Instant memories</p>
+</div>
+
+<div>
+<h4>Vintage Booth</h4>
+<p>₹349 • Retro charm</p>
+</div>
+
+<div>
+<h4>Group Session</h4>
+<p>₹499 • Memories with everyone</p>
+</div>
+</div>
+
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="tel" placeholder="Phone Number" required>
+
+<div class="photo-grid">
+<select required>
+<option value="">Number of People</option>
+<option>Solo</option>
+<option>2 People</option>
+<option>3–4 People</option>
+<option>5 or More</option>
+</select>
+
+<select required>
+<option value="">Choose Session</option>
+<option>Classic Booth ₹199</option>
+<option>Polaroid Session ₹299</option>
+<option>Vintage Booth ₹349</option>
+<option>Group Session ₹499</option>
+</select>
+
+<input type="date">
+<input type="time">
+</div>
+
+<button type="button" class="btn">Reserve My Session ♡</button>
+</form>
+</div>
+</section>
+
+<!-- PAYMENT -->
+
+<section class="payment" id="payment">
+<h2>Meal Town Payments</h2>
+<p>Good food, easy payments, happy moments.</p>
+
+<div class="payment-box">
+<h3>Choose Your Payment Method</h3>
+
+<div class="payment-options">
+<div class="pay">♡ UPI</div>
+<div class="pay">♡ Debit / Credit Card</div>
+<div class="pay">♡ Pay at Counter</div>
+<div class="pay">♡ Cash</div>
+</div>
+
+<input type="text" placeholder="Name on Order">
+<input type="text" placeholder="Order / Booking Reference">
+<select>
+<option>Select Payment Method</option>
+<option>UPI</option>
+<option>Debit Card</option>
+<option>Credit Card</option>
+<option>Pay at Counter</option>
+<option>Cash</option>
+</select>
+
+<button class="btn green-btn" type="button">Proceed to Payment →</button>
+
+<p style="font-size:12px;color:#71856d">
+Secure, simple and convenient payment experience.
+</p>
+</div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+<h2>A Little Love From Our Visitors</h2>
+
+<div class="review-grid">
+<div class="review">
+<p class="gold">★★★★★</p>
+<p>"Amazing food and such a beautiful atmosphere."</p>
+</div>
+
+<div class="review">
+<p class="gold">★★★★★</p>
+<p>"Loved exploring all the food corners!"</p>
+</div>
+
+<div class="review">
+<p class="gold">★★★★★</p>
+<p>"A perfect place to spend time with friends."</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<h2>Let's Stay Connected</h2>
+<p>Questions, feedback or a little love? Write to us.</p>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button type="button" class="btn">Send Message ♡</button>
+</form>
+</section>
+
+<footer>
+<h2 style="color:#f5dce5">♡ MEAL TOWN ♡</h2>
+<p>A little food, a lot of memories.</p>
+<p>✦ Eat • Enjoy • Repeat ✦</p>
+<hr>
+<p>© 2026 Meal Town</p>
+<a href="#home">Back to Top ↑</a>
+</footer>
+
+</body>
+</html>
+```

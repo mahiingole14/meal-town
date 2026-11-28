@@ -1,0 +1,428 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Corner | Meal Town</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #FAF7F1;
+    font-family: 'Poppins', sans-serif;
+    color: #5F5143;
+}
+
+/* HEADER */
+
+header {
+    background: #E9DFD1;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #C6A66B;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #78654D;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #C6A66B;
+}
+
+nav a {
+    text-decoration: none;
+    color: #796650;
+    margin-left: 25px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C6A66B;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #E9DFD1, #FAF7F1, #E7D9C7);
+}
+
+.hero .small {
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: #9B8460;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    color: #78654D;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #AAB49A;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #77695B;
+}
+
+.hero .decor {
+    margin-top: 25px;
+    font-size: 24px;
+    color: #C6A66B;
+}
+
+/* MENU */
+
+.menu-section {
+    padding: 70px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #78654D;
+}
+
+.section-heading p {
+    font-size: 13px;
+    margin-top: 12px;
+    color: #998675;
+}
+
+.section-heading .line {
+    width: 70px;
+    height: 2px;
+    background: #C6A66B;
+    margin: 20px auto;
+}
+
+/* MENU CARDS */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background: #FFFFFF;
+    border: 1px solid #E6DACA;
+    border-radius: 22px;
+    padding: 30px 25px;
+    text-align: center;
+    transition: 0.35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(122, 101, 77, 0.12);
+    border-color: #C6A66B;
+}
+
+.menu-card .food-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.menu-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #78654D;
+    margin-bottom: 12px;
+}
+
+.menu-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #998878;
+    min-height: 45px;
+}
+
+.menu-card .price {
+    display: inline-block;
+    margin-top: 22px;
+    color: #A18345;
+    font-weight: 600;
+    font-size: 19px;
+    border-top: 1px solid #E9DCC8;
+    padding-top: 15px;
+    width: 100%;
+}
+
+/* SPECIAL SECTION */
+
+.special {
+    margin: 30px 8% 80px;
+    background: #E8DCD0;
+    border-radius: 30px;
+    padding: 60px 25px;
+    text-align: center;
+    position: relative;
+    border: 1px solid #D6C5A8;
+}
+
+.special .tag {
+    color: #A18345;
+    letter-spacing: 3px;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.special h2 {
+    font-family: 'Playfair Display', serif;
+    color: #78654D;
+    font-size: 37px;
+    margin: 15px 0;
+}
+
+.special p {
+    max-width: 550px;
+    margin: auto;
+    font-size: 13px;
+    line-height: 2;
+    color: #77695B;
+}
+
+.special .special-emoji {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.special a {
+    display: inline-block;
+    background: #78866C;
+    color: white;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.special a:hover {
+    background: #5F6D54;
+    transform: scale(1.04);
+}
+
+/* FOOTER */
+
+footer {
+    background: #78654D;
+    padding: 40px 20px;
+    text-align: center;
+    color: #F8F1E7;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 12px;
+    line-height: 2;
+    color: #E7DCCB;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #E9CFA0;
+    margin: 0 12px;
+    font-size: 12px;
+}
+
+footer .copyright {
+    margin-top: 25px;
+    font-size: 10px;
+    color: #D5C4AD;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .special h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">Meal Town<span>♡</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <p class="small">A little spice, a lot of love</p>
+
+    <h1>Spice <span>Corner</span></h1>
+
+    <p>
+        From creamy curries to comforting Indian classics,
+        discover the warmth of traditional flavours served with a little
+        Meal Town magic. Every dish is a celebration of spices,
+        memories and homemade happiness.
+    </p>
+
+    <div class="decor">✧ ─── ♡ ─── ✧</div>
+</section>
+
+<!-- MENU -->
+
+<section class="menu-section">
+
+    <div class="section-heading">
+        <h2>Our Indian Kitchen</h2>
+        <div class="line"></div>
+        <p>Comfort food, rich flavours & a whole lot of desi love ♡</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="menu-card">
+            <div class="food-icon">🍛</div>
+            <h3>Paneer Butter Masala</h3>
+            <p>Soft paneer cubes in a rich, creamy tomato and butter gravy.</p>
+            <div class="price">₹229</div>
+        </div>
+
+        <div class="menu-card">
+            <div class="food-icon">🫓</div>
+            <h3>Butter Naan</h3>
+            <p>Soft, fluffy naan brushed with warm butter and served fresh.</p>
+            <div class="price">₹49</div>
+        </div>
+
+        <div class="menu-card">
+            <div class="food-icon">🍚</div>
+            <h3>Veg Biryani</h3>
+            <p>Fragrant basmati rice layered with spices, vegetables and herbs.</p>
+            <div class="price">₹179</div>
+        </div>
+
+        <div class="menu-card">
+            <div class="food-icon">🥘</div>
+            <h3>Chole Bhature</h3>
+            <p>Spicy Punjabi chickpeas served with golden, fluffy bhature.</p>
+            <div class="price">₹149</div>
+        </div>
+
+        <div class="menu-card">
+            <div class="food-icon">🍲</div>
+            <h3>Pav Bhaji</h3>
+            <p>Buttery pav with a delicious mashed vegetable bhaji and spices.</p>
+            <div class="price">₹129</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SPECIAL -->
+
+<section class="special">
+
+    <p class="tag">Made with love & desi flavours</p>
+
+    <div class="special-emoji">🌿 ✨ 🍛</div>
+
+    <h2>Something Warm.<br>Something Wonderful.</h2>
+
+    <p>
+        Gather your favourite people, share a table and let the aroma of
+        Indian spices make your day a little more beautiful.
+        Because at Meal Town, happiness is always served hot!
+    </p>
+
+    <a href="index.html#payment">Make it a Meal ♡</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Spice Corner ♡</h2>
+
+    <p>Where every flavour tells a story.</p>
+
+    <div class="footer-links">
+        <a href="index.html">Back to Meal Town</a>
+        <a href="index.html#food">Explore Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Meal Town · Made with love, spices & a little magic ✧
+    </p>
+
+</footer>
+
+</body>
+</html>
+```

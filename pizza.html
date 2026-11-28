@@ -1,0 +1,140 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pizza Palace | Meal Town</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ background:#fff3f6;
+ color:#594d47;
+ font-family:'Poppins',sans-serif;
+}
+
+header{
+ background:#f1dce5;
+ padding:20px;
+ text-align:center;
+}
+
+h1,h2,h3{font-family:'Playfair Display',serif;color:#a7607b}
+
+.hero{
+ background:#e4edf5;
+ padding:35px 20px;
+ text-align:center;
+}
+
+section{padding:35px 7%}
+
+.menu{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+
+.item{
+ background:#fff;
+ border-radius:18px;
+ padding:20px;
+ border:1px solid #e8d5cc;
+ box-shadow:0 5px 15px #baa99a22;
+}
+
+.item:nth-child(3n+1){background:#f9e6ed}
+.item:nth-child(3n+2){background:#e6f0f6}
+.item:nth-child(3n+3){background:#e9efdf}
+
+.price{color:#71856d;font-weight:bold}
+
+.btn{
+ display:inline-block;
+ padding:11px 22px;
+ background:#71856d;
+ color:white;
+ text-decoration:none;
+ border-radius:25px;
+ border:0;
+ margin:8px;
+ cursor:pointer;
+}
+
+.btn:hover{background:#a7607b}
+
+footer{
+ background:#71856d;
+ color:white;
+ text-align:center;
+ padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>♡ MEAL TOWN ♡</h1>
+<a href="index.html" class="btn">← Back to Meal Town</a>
+</header>
+
+<div class="hero">
+<h2>🍕 Pizza Palace</h2>
+<p>Fresh from the oven, made with love.</p>
+</div>
+
+<section>
+<h2 style="text-align:center">Our Menu</h2>
+
+<div class="menu">
+
+<div class="item">
+<h3>Margherita</h3>
+<p>Classic tomato, mozzarella and basil.</p>
+<p class="price">₹149</p>
+</div>
+
+<div class="item">
+<h3>Farmhouse</h3>
+<p>Garden vegetables, cheese and herbs.</p>
+<p class="price">₹229</p>
+</div>
+
+<div class="item">
+<h3>Peri Peri Pizza</h3>
+<p>A spicy, flavourful cheesy delight.</p>
+<p class="price">₹249</p>
+</div>
+
+<div class="item">
+<h3>Four Cheese Pizza</h3>
+<p>A delicious blend of four cheeses.</p>
+<p class="price">₹279</p>
+</div>
+
+<div class="item">
+<h3>Garlic Bread</h3>
+<p>Golden, buttery and beautifully toasted.</p>
+<p class="price">₹99</p>
+</div>
+
+</div>
+
+<div style="text-align:center;margin-top:30px">
+<a href="index.html#payment" class="btn">Go to Payment ♡</a>
+<a href="index.html#food" class="btn">Explore Other Food Courts</a>
+</div>
+</section>
+
+<footer>
+<p>♡ Meal Town — Eat • Enjoy • Repeat ♡</p>
+</footer>
+
+</body>
+</html>
+```

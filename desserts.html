@@ -1,0 +1,310 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dessert Dreams | Meal Town</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FBF8FC;
+    color:#82748B;
+}
+
+header{
+    background:#F0E8F5;
+    text-align:center;
+    padding:22px;
+    border-bottom:1px solid #D8C5E1;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    color:#927A9F;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:7px;
+    color:#A493AD;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#85758C;
+    margin:10px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#D19BAE;
+}
+
+.hero{
+    text-align:center;
+    padding:75px 20px;
+    background:linear-gradient(135deg,#EFE4F5,#F8E7EB,#FAF2E7);
+}
+
+.tag{
+    color:#BEA16C;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:18px;
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    color:#967AA2;
+}
+
+.hero p{
+    margin-top:18px;
+    font-size:14px;
+    line-height:2;
+    color:#A08FA5;
+}
+
+.btn{
+    display:inline-block;
+    background:#B49ABF;
+    color:white;
+    text-decoration:none;
+    padding:13px 28px;
+    border-radius:30px;
+    font-size:13px;
+    margin-top:25px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#927A9D;
+    transform:translateY(-3px);
+}
+
+.menu{
+    padding:65px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    color:#927AA0;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:13px;
+    margin:12px 0 40px;
+    color:#B1A0B4;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border:1px solid #E8DDEA;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px #C9B8D550;
+}
+
+.emoji{
+    font-size:38px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:#977CA2;
+    margin:15px 0 8px;
+}
+
+.card p{
+    font-size:12px;
+    color:#A79AA8;
+    line-height:1.9;
+}
+
+.price{
+    display:block;
+    margin-top:17px;
+    color:#B69A68;
+    font-size:19px;
+    font-weight:500;
+}
+
+.special{
+    background:#F1E8F4;
+    padding:55px 20px;
+    text-align:center;
+}
+
+.special h2{
+    font-family:'Playfair Display',serif;
+    font-size:33px;
+    color:#95799F;
+}
+
+.special p{
+    margin-top:15px;
+    font-size:13px;
+    line-height:2;
+    color:#A18DA6;
+}
+
+hr{
+    width:65px;
+    margin:22px auto;
+    border:0;
+    border-top:1px solid #C5A76D;
+}
+
+footer{
+    background:#84728D;
+    text-align:center;
+    padding:30px 15px;
+    color:#FBF7FC;
+    font-size:12px;
+    line-height:2.2;
+}
+
+footer a{
+    color:#F3D7E3;
+    text-decoration:none;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:35px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Meal Town ♡</h1>
+    <p>A LITTLE TOWN FULL OF BIG CRAVINGS</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">DESSERTS • SWEET MOMENTS • LITTLE JOYS</div>
+    <h2>Welcome to Dessert Dreams 🍰</h2>
+
+    <p>
+        A sprinkle of sweetness, a spoonful of magic.<br>
+        Your dreamy dessert escape in Meal Town.
+    </p>
+
+    <a href="#menu" class="btn">Explore Our Menu ↓</a>
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Our Sweet Menu</h2>
+    <p class="subtitle">Life is short, make it a little sweeter. ♡</p>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <div class="emoji">🍫</div>
+            <h3>Lava Cake</h3>
+            <p>Warm chocolate cake with a gooey molten centre that melts with every bite.</p>
+            <span class="price">₹129</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍨</div>
+            <h3>Brownie Sundae</h3>
+            <p>Rich brownie chunks, creamy ice cream, chocolate drizzle and crunchy toppings.</p>
+            <span class="price">₹159</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍰</div>
+            <h3>Cheesecake</h3>
+            <p>Silky, creamy cheesecake with a buttery biscuit base and delicate sweetness.</p>
+            <span class="price">₹179</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍮</div>
+            <h3>Chocolate Mousse</h3>
+            <p>Light, airy and velvety chocolate mousse made for chocolate lovers.</p>
+            <span class="price">₹119</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧇</div>
+            <h3>Belgian Waffle</h3>
+            <p>Golden crisp waffles served with sweet toppings and a delicious chocolate drizzle.</p>
+            <span class="price">₹149</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="special">
+    <h2>Sprinkle a Little Happiness ✧</h2>
+    <hr>
+    <p>
+        For celebrations, midnight cravings and ordinary days that deserve sweetness.<br>
+        Every dessert tells a little story of happiness.
+    </p>
+
+    <a href="index.html#payment" class="btn">Proceed to Payment ♡</a>
+</section>
+
+<footer>
+    <p>♡ Dessert Dreams · Meal Town ♡</p>
+    <p>Sweet treats, soft moments, beautiful memories.</p>
+    <p><a href="index.html">← Back to Meal Town</a></p>
+    <p>✧ Made with love in Meal Town ✧</p>
+</footer>
+
+</body>
+</html>
+```

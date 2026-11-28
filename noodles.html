@@ -1,0 +1,310 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Noodle Nest | Meal Town</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#F7F7F0;
+    color:#65715D;
+}
+
+header{
+    background:#E6EDE3;
+    padding:22px;
+    text-align:center;
+    border-bottom:1px solid #C5D0BB;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    color:#657C65;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:7px;
+    color:#8C9A83;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#687665;
+    margin:10px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#C28D98;
+}
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:linear-gradient(135deg,#E7EEE5,#E4EEF3,#F5E8E8);
+}
+
+.tag{
+    font-size:11px;
+    letter-spacing:4px;
+    color:#B08A65;
+    margin-bottom:18px;
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    color:#687D65;
+}
+
+.hero p{
+    margin-top:18px;
+    font-size:14px;
+    line-height:2;
+    color:#778476;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:13px 28px;
+    background:#8A9C85;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:13px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#65775F;
+    transform:translateY(-3px);
+}
+
+.menu{
+    padding:65px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    color:#687D65;
+}
+
+.subtitle{
+    text-align:center;
+    margin:12px 0 40px;
+    font-size:13px;
+    color:#9AA28F;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#FFFFFF;
+    padding:28px;
+    border:1px solid #E1E5D9;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px #B9C5B255;
+}
+
+.emoji{
+    font-size:38px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:#73836C;
+    margin:15px 0 8px;
+}
+
+.card p{
+    font-size:12px;
+    line-height:1.9;
+    color:#94978A;
+}
+
+.price{
+    display:block;
+    margin-top:17px;
+    font-size:19px;
+    font-weight:500;
+    color:#B28D5B;
+}
+
+.special{
+    text-align:center;
+    padding:55px 20px;
+    background:#E9F0E6;
+}
+
+.special h2{
+    font-family:'Playfair Display',serif;
+    color:#6B7D65;
+    font-size:33px;
+}
+
+.special p{
+    margin-top:15px;
+    font-size:13px;
+    line-height:2;
+    color:#83907D;
+}
+
+hr{
+    width:65px;
+    margin:22px auto;
+    border:0;
+    border-top:1px solid #C5A76D;
+}
+
+footer{
+    background:#697863;
+    text-align:center;
+    color:#F8F6F0;
+    padding:30px 15px;
+    font-size:12px;
+    line-height:2.2;
+}
+
+footer a{
+    text-decoration:none;
+    color:#F1D5D9;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:35px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Meal Town ♡</h1>
+    <p>A LITTLE TOWN FULL OF BIG CRAVINGS</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">NOODLES • WOK • ASIAN COMFORT</div>
+    <h2>Welcome to Noodle Nest 🍜</h2>
+
+    <p>
+        Twirls of flavour, bowls of happiness.<br>
+        Your cozy little noodle escape in Meal Town.
+    </p>
+
+    <a href="#menu" class="btn">Explore Our Menu ↓</a>
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Our Little Menu</h2>
+    <p class="subtitle">A warm bowl, a happy soul. ♡</p>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <div class="emoji">🍜</div>
+            <h3>Hakka Noodles</h3>
+            <p>Classic wok-tossed noodles with crunchy vegetables and a touch of flavourful seasoning.</p>
+            <span class="price">₹139</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌶️</div>
+            <h3>Schezwan Noodles</h3>
+            <p>Fiery noodles tossed in bold Schezwan sauce with veggies and a delicious kick.</p>
+            <span class="price">₹159</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥢</div>
+            <h3>Chicken Noodles</h3>
+            <p>A comforting noodle bowl with tender chicken, fresh vegetables and savoury sauces.</p>
+            <span class="price">₹189</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧄</div>
+            <h3>Chilli Garlic Noodles</h3>
+            <p>Garlicky noodles with a hint of chilli, tossed together for a flavour-packed bite.</p>
+            <span class="price">₹149</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥟</div>
+            <h3>Spring Rolls</h3>
+            <p>Golden crispy rolls filled with delicious vegetables and served with dipping sauce.</p>
+            <span class="price">₹119</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="special">
+    <h2>A Little Slurp of Happiness ✧</h2>
+    <hr>
+    <p>
+        Good noodles, great company and a table full of memories.<br>
+        Some happiness is best served in a bowl.
+    </p>
+
+    <a href="index.html#payment" class="btn">Proceed to Payment ♡</a>
+</section>
+
+<footer>
+    <p>♡ Noodle Nest · Meal Town ♡</p>
+    <p>Warm bowls. Wonderful moments. Happy hearts.</p>
+    <p><a href="index.html">← Back to Meal Town</a></p>
+    <p>✧ Made with love in Meal Town ✧</p>
+</footer>
+
+</body>
+</html>
+```

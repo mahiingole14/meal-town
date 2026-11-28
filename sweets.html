@@ -1,0 +1,310 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sweet Treats | Meal Town</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FFF9F6;
+    color:#987D7B;
+}
+
+header{
+    background:#F4E4E7;
+    text-align:center;
+    padding:22px;
+    border-bottom:1px solid #E0C5CA;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    color:#B1808B;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:7px;
+    color:#B39599;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#92777A;
+    margin:10px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#C58E9B;
+}
+
+.hero{
+    text-align:center;
+    padding:75px 20px;
+    background:linear-gradient(135deg,#F5E3E7,#E5EDF5,#FFF1D9);
+}
+
+.tag{
+    color:#BEA16C;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:18px;
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    color:#B07E8B;
+}
+
+.hero p{
+    margin-top:18px;
+    font-size:14px;
+    line-height:2;
+    color:#A38C8D;
+}
+
+.btn{
+    display:inline-block;
+    background:#C18D98;
+    color:white;
+    text-decoration:none;
+    padding:13px 28px;
+    border-radius:30px;
+    font-size:13px;
+    margin-top:25px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#9D747C;
+    transform:translateY(-3px);
+}
+
+.menu{
+    padding:65px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    color:#B0808A;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:13px;
+    margin:12px 0 40px;
+    color:#B49A9C;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border:1px solid #F0DDE0;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px #D8BFC555;
+}
+
+.emoji{
+    font-size:38px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:#B1818B;
+    margin:15px 0 8px;
+}
+
+.card p{
+    font-size:12px;
+    color:#AA9696;
+    line-height:1.9;
+}
+
+.price{
+    display:block;
+    margin-top:17px;
+    color:#BA9762;
+    font-size:19px;
+    font-weight:500;
+}
+
+.special{
+    background:#F4E7E9;
+    padding:55px 20px;
+    text-align:center;
+}
+
+.special h2{
+    font-family:'Playfair Display',serif;
+    font-size:33px;
+    color:#B08089;
+}
+
+.special p{
+    margin-top:15px;
+    font-size:13px;
+    line-height:2;
+    color:#A58C8E;
+}
+
+hr{
+    width:65px;
+    margin:22px auto;
+    border:0;
+    border-top:1px solid #C5A76D;
+}
+
+footer{
+    background:#97777A;
+    text-align:center;
+    padding:30px 15px;
+    color:#FBF7F5;
+    font-size:12px;
+    line-height:2.2;
+}
+
+footer a{
+    color:#F5D8E1;
+    text-decoration:none;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:35px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Meal Town ♡</h1>
+    <p>A LITTLE TOWN FULL OF BIG CRAVINGS</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">BAKED WITH LOVE • LITTLE SWEET JOYS</div>
+    <h2>Welcome to Sweet Treats 🍩</h2>
+
+    <p>
+        Freshly baked happiness and sugary little dreams.<br>
+        Your charming boutique bakery in Meal Town.
+    </p>
+
+    <a href="#menu" class="btn">Explore Our Menu ↓</a>
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Fresh From the Bakery</h2>
+    <p class="subtitle">A little sweetness makes everything better. ♡</p>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <div class="emoji">🧁</div>
+            <h3>Cupcake</h3>
+            <p>A soft, fluffy cupcake topped with delicate swirls of creamy frosting.</p>
+            <span class="price">₹79</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍰</div>
+            <h3>Red Velvet</h3>
+            <p>Velvety red cake layered with smooth cream cheese frosting.</p>
+            <span class="price">₹99</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥐</div>
+            <h3>Croissant</h3>
+            <p>Golden, buttery pastry with delicate flaky layers and a melt-in-your-mouth centre.</p>
+            <span class="price">₹119</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧁</div>
+            <h3>Muffin</h3>
+            <p>A freshly baked, soft muffin with a tender crumb and delicious little surprises.</p>
+            <span class="price">₹99</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍩</div>
+            <h3>Donut</h3>
+            <p>A fluffy, freshly glazed donut finished with sweet toppings and a sprinkle of joy.</p>
+            <span class="price">₹89</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="special">
+    <h2>Life Is Better With Sprinkles ✧</h2>
+    <hr>
+    <p>
+        For sweet cravings, surprise treats and little celebrations.<br>
+        Every bite is a tiny reason to smile.
+    </p>
+
+    <a href="index.html#payment" class="btn">Proceed to Payment ♡</a>
+</section>
+
+<footer>
+    <p>♡ Sweet Treats · Meal Town ♡</p>
+    <p>Fresh pastries, sweet memories, endless happiness.</p>
+    <p><a href="index.html">← Back to Meal Town</a></p>
+    <p>✧ Made with love in Meal Town ✧</p>
+</footer>
+
+</body>
+</html>
+```

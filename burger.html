@@ -1,0 +1,309 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Burger Barn | Meal Town</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FAF7F2;
+    color:#695548;
+}
+
+header{
+    background:#F3E5E5;
+    padding:22px;
+    text-align:center;
+    border-bottom:1px solid #D8BD9B;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    color:#9A6D65;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:13px;
+    letter-spacing:3px;
+    margin-top:5px;
+    color:#8A7566;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#725D50;
+    margin:10px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#C28D91;
+}
+
+.hero{
+    text-align:center;
+    padding:65px 20px;
+    background:linear-gradient(135deg,#F4E5E1,#F9F3E9,#E5EDF2);
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    color:#8A6657;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:14px;
+    line-height:2;
+}
+
+.tag{
+    color:#B18A52;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#B88C91;
+    color:white;
+    padding:13px 28px;
+    margin-top:25px;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:13px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#8A7566;
+    transform:translateY(-3px);
+}
+
+.menu{
+    padding:65px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:35px;
+    color:#8A6657;
+}
+
+.subtitle{
+    text-align:center;
+    margin:12px 0 40px;
+    font-size:13px;
+    color:#A18B7C;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:28px;
+    border-radius:20px;
+    border:1px solid #E8DCD2;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px #D9C8BB55;
+}
+
+.card .emoji{
+    font-size:38px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    margin:15px 0 8px;
+    color:#8C6859;
+}
+
+.card p{
+    font-size:12px;
+    line-height:1.8;
+    color:#958578;
+}
+
+.price{
+    display:block;
+    margin-top:18px;
+    color:#B38A53;
+    font-size:19px;
+    font-weight:500;
+}
+
+.special{
+    background:#F4E8EA;
+    text-align:center;
+    padding:55px 20px;
+}
+
+.special h2{
+    font-family:'Playfair Display',serif;
+    font-size:32px;
+    color:#986E73;
+}
+
+.special p{
+    margin-top:15px;
+    font-size:13px;
+    line-height:2;
+}
+
+footer{
+    background:#796657;
+    color:#F9F2E9;
+    text-align:center;
+    padding:30px 15px;
+    font-size:12px;
+    line-height:2.2;
+}
+
+footer a{
+    color:#F1D6D8;
+    text-decoration:none;
+}
+
+hr{
+    width:60px;
+    margin:22px auto;
+    border:0;
+    border-top:1px solid #C3A875;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:35px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Meal Town ♡</h1>
+    <p>A LITTLE TOWN FULL OF BIG CRAVINGS</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">BURGERS • FRIES • GOOD MOOD</div>
+    <h2>Welcome to Burger Barn 🍔</h2>
+
+    <p>
+        Stacked with flavour, filled with happiness.<br>
+        Your comfort food corner in Meal Town.
+    </p>
+
+    <a href="#menu" class="btn">Explore Our Menu ↓</a>
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Our Delicious Menu</h2>
+    <p class="subtitle">Made with love, served with a little happiness ♡</p>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <div class="emoji">🍔</div>
+            <h3>Classic Burger</h3>
+            <p>A timeless favourite with a juicy patty, fresh lettuce and our signature sauce.</p>
+            <span class="price">₹99</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧀</div>
+            <h3>Cheese Burger</h3>
+            <p>A delicious burger layered with melted cheese and creamy goodness.</p>
+            <span class="price">₹139</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">✨</div>
+            <h3>Crispy Burger</h3>
+            <p>Golden, crunchy, perfectly seasoned and packed with irresistible flavour.</p>
+            <span class="price">₹149</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍔</div>
+            <h3>Double Patty Burger</h3>
+            <p>Double the patties, double the layers and twice the happiness.</p>
+            <span class="price">₹179</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍟</div>
+            <h3>Loaded Fries</h3>
+            <p>Crispy golden fries covered in delicious sauces and cheesy toppings.</p>
+            <span class="price">₹149</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="special">
+    <h2>Made for Your Happy Days ✧</h2>
+    <hr>
+    <p>
+        A little cheese, a little crunch and a whole lot of happiness.<br>
+        Because every day deserves a delicious treat.
+    </p>
+
+    <a href="index.html#payment" class="btn">Proceed to Payment ♡</a>
+</section>
+
+<footer>
+    <p>♡ Burger Barn · Meal Town ♡</p>
+    <p>Good food, warm hearts, happy moments.</p>
+    <p><a href="index.html">← Back to Meal Town</a></p>
+    <p>✧ Made with love in Meal Town ✧</p>
+</footer>
+
+</body>
+</html>
+```

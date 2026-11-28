@@ -1,0 +1,310 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Coffee Cabin | Meal Town</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FAF7F2;
+    color:#796858;
+}
+
+header{
+    background:#E9DFD1;
+    text-align:center;
+    padding:22px;
+    border-bottom:1px solid #C9B59A;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    color:#8A7566;
+    letter-spacing:2px;
+}
+
+header p{
+    font-size:12px;
+    letter-spacing:3px;
+    margin-top:7px;
+    color:#A08D7A;
+}
+
+nav{
+    margin-top:18px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#776756;
+    margin:10px;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#C18C97;
+}
+
+.hero{
+    text-align:center;
+    padding:75px 20px;
+    background:linear-gradient(135deg,#E8DFD2,#F4E8E8,#E6EEE5);
+}
+
+.tag{
+    color:#B69A68;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:18px;
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+    color:#8B7564;
+}
+
+.hero p{
+    margin-top:18px;
+    font-size:14px;
+    line-height:2;
+    color:#978574;
+}
+
+.btn{
+    display:inline-block;
+    background:#9A8572;
+    color:white;
+    text-decoration:none;
+    padding:13px 28px;
+    border-radius:30px;
+    font-size:13px;
+    margin-top:25px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#776452;
+    transform:translateY(-3px);
+}
+
+.menu{
+    padding:65px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    color:#8B7564;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:13px;
+    margin:12px 0 40px;
+    color:#A99885;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border:1px solid #E8DED1;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px #C7B7A655;
+}
+
+.emoji{
+    font-size:38px;
+}
+
+.card h3{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:#8D7563;
+    margin:15px 0 8px;
+}
+
+.card p{
+    font-size:12px;
+    color:#A09283;
+    line-height:1.9;
+}
+
+.price{
+    display:block;
+    margin-top:17px;
+    color:#B89462;
+    font-size:19px;
+    font-weight:500;
+}
+
+.special{
+    background:#E9E3D8;
+    padding:55px 20px;
+    text-align:center;
+}
+
+.special h2{
+    font-family:'Playfair Display',serif;
+    font-size:33px;
+    color:#887461;
+}
+
+.special p{
+    margin-top:15px;
+    font-size:13px;
+    line-height:2;
+    color:#998775;
+}
+
+hr{
+    width:65px;
+    margin:22px auto;
+    border:0;
+    border-top:1px solid #C5A76D;
+}
+
+footer{
+    background:#776657;
+    text-align:center;
+    padding:30px 15px;
+    color:#FBF7F0;
+    font-size:12px;
+    line-height:2.2;
+}
+
+footer a{
+    color:#F0D3D6;
+    text-decoration:none;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:35px;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Meal Town ♡</h1>
+    <p>A LITTLE TOWN FULL OF BIG CRAVINGS</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#food">Food Courts</a>
+        <a href="index.html#payment">Payment</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="tag">COFFEE • COMFORT • SLOW MOMENTS</div>
+    <h2>Welcome to Coffee Cabin ☕</h2>
+
+    <p>
+        Where the coffee is warm and the moments are sweeter.<br>
+        Your cozy little café corner in Meal Town.
+    </p>
+
+    <a href="#menu" class="btn">Explore Our Menu ↓</a>
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Our Café Menu</h2>
+    <p class="subtitle">Sip slowly. Stay a little longer. ♡</p>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <div class="emoji">☕</div>
+            <h3>Cappuccino</h3>
+            <p>Rich espresso topped with velvety milk foam and a delicate dusting of cocoa.</p>
+            <span class="price">₹119</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥛</div>
+            <h3>Latte</h3>
+            <p>Smooth espresso blended with steamed milk for a soft, creamy coffee experience.</p>
+            <span class="price">₹129</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍫</div>
+            <h3>Mocha</h3>
+            <p>A beautiful blend of espresso, chocolate and creamy milk for a little indulgence.</p>
+            <span class="price">₹149</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧋</div>
+            <h3>Cold Coffee</h3>
+            <p>Chilled, creamy coffee with a refreshing taste and a delicious frothy finish.</p>
+            <span class="price">₹129</span>
+        </div>
+
+        <div class="card">
+            <div class="emoji">✨</div>
+            <h3>Caramel Frappe</h3>
+            <p>Blended iced coffee with buttery caramel sweetness and a dreamy creamy texture.</p>
+            <span class="price">₹169</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="special">
+    <h2>Take a Moment, Take a Sip ✧</h2>
+    <hr>
+    <p>
+        For rainy afternoons, long conversations and peaceful little breaks.<br>
+        Some of life's best moments begin with a cup of coffee.
+    </p>
+
+    <a href="index.html#payment" class="btn">Proceed to Payment ♡</a>
+</section>
+
+<footer>
+    <p>♡ Coffee Cabin · Meal Town ♡</p>
+    <p>Warm cups, cozy corners, beautiful memories.</p>
+    <p><a href="index.html">← Back to Meal Town</a></p>
+    <p>✧ Made with love in Meal Town ✧</p>
+</footer>
+
+</body>
+</html>
+```

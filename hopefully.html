@@ -1,0 +1,401 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>♡ Meal Town ♡</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;600;700&display=swap');
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{
+ margin:0;
+ font-family:'Poppins',sans-serif;
+ background:#fff0f5;
+ color:#594b59;
+}
+
+header{
+ background:#ffdce9;
+ padding:18px;
+ text-align:center;
+ border-bottom:3px solid #e8c77b;
+}
+
+header h1{
+ color:#b65f83;
+ margin:0;
+ font:700 36px 'Playfair Display',serif;
+}
+
+nav{margin-top:12px}
+
+nav a{
+ color:#668eaf;
+ text-decoration:none;
+ margin:8px;
+ font-weight:bold;
+}
+
+nav a:hover{color:#bd829e;text-decoration:underline}
+
+section{padding:28px 7%;text-align:center}
+
+.hero{
+ background:#dceffc;
+ padding:45px 15px;
+ border-radius:0 0 35px 35px;
+}
+
+h2{
+ font:600 30px 'Playfair Display',serif;
+ color:#b65f83;
+ display:inline-block;
+ border-bottom:2px solid #dfb6c8;
+ padding-bottom:6px;
+ margin-bottom:18px;
+}
+
+h2:after{content:" ✧";color:#c6a04c}
+
+.hero h2{
+ font:700 48px 'Cormorant Garamond',serif;
+}
+
+h3{font-family:'Quicksand',sans-serif;color:#668eaf}
+
+p{line-height:1.8}
+
+.btn{
+ display:inline-block;
+ background:linear-gradient(135deg,#e8a8c1,#d9b4e8);
+ color:white;
+ padding:11px 22px;
+ border-radius:25px;
+ text-decoration:none;
+ margin:8px;
+ border:0;
+ box-shadow:0 4px 10px #d7a8be55;
+ transition:.3s;
+}
+
+.btn:hover{transform:scale(1.05)}
+
+.pink{background:#ffe1ec}
+.blue{background:#e1f2ff}
+.lavender{background:#eee5ff}
+.beige{background:#f8efdf}
+.mocha{background:#ead9ca}
+.yellow{background:#fff5cc}
+.cream{background:#fff8eb}
+.gold{color:#c6a04c}
+
+.mealtown-image{
+ width:90%;
+ max-width:1100px;
+ display:block;
+ margin:25px auto;
+ border-radius:25px;
+ border:4px solid #f3d6e5;
+ box-shadow:0 8px 25px #d9b6c555;
+}
+
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:15px;
+}
+
+.card{
+ padding:17px;
+ border-radius:20px;
+ border:1px solid #ead4c6;
+ box-shadow:0 5px 15px #d9b6c544;
+ transition:.3s;
+}
+
+.card:nth-child(6n+1){background:#fff0f5}
+.card:nth-child(6n+2){background:#eaf5ff}
+.card:nth-child(6n+3){background:#f0eaff}
+.card:nth-child(6n+4){background:#fff6d9}
+.card:nth-child(6n+5){background:#f5e8da}
+.card:nth-child(6n+6){background:#e8f3e9}
+
+.card:hover{transform:translateY(-5px)}
+
+.card p{font-size:14px}
+
+details{
+ margin-top:10px;
+ background:#eaf4ff;
+ border:1px solid #d3e5f5;
+ padding:10px;
+ border-radius:12px;
+ text-align:left;
+}
+
+summary{cursor:pointer;color:#668eaf;font-weight:bold}
+details p{line-height:1.9}
+
+input,textarea{
+ width:90%;
+ padding:11px;
+ margin:7px;
+ border:1px solid #e8c9d7;
+ border-radius:12px;
+ background:#fffafc;
+ font-family:'Poppins',sans-serif;
+}
+
+input:focus,textarea:focus{outline:1px solid #c9b1e8}
+
+hr{
+ border:0;
+ border-top:1px solid #e5c58a;
+ width:65%;
+ margin:23px auto;
+}
+
+footer{
+ background:#e4eff9;
+ border-top:3px solid #e6c78b;
+ padding:22px;
+ text-align:center;
+ color:#536d83;
+}
+
+footer h2{color:#b65f83}
+
+::selection{background:#f5cddd;color:#72546a}
+
+@media(max-width:600px){
+ header h1{font-size:28px}
+ nav a{display:inline-block;margin:6px}
+ .hero h2{font-size:36px}
+ section{padding:25px 5%}
+ .mealtown-image{width:96%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>♡ MEAL TOWN ♡</h1>
+<p class="gold">✧ A little world of lovely flavours ✧</p>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#food">Food Courts</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+<p class="gold">⋆｡°✩ WELCOME, FOOD LOVERS ✩°｡⋆</p>
+<h2>Welcome to Meal Town! ♡</h2>
+<p>A little food paradise filled with delicious bites,<br>
+sweet treats and happy vibes.</p>
+<p class="gold">✦ EAT • ENJOY • REPEAT ✦</p>
+<a class="btn" href="#food">Explore Food Courts ♡</a>
+</section>
+
+<!-- MEAL TOWN IMAGE -->
+
+<div class="pink" style="text-align:center;padding:20px">
+<p class="gold">✧･ﾟ: *✧･ﾟ:* ♡ *:･ﾟ✧*:･ﾟ✧</p>
+
+<img src="mealtown-image.png"
+alt="Welcome to Meal Town"
+class="mealtown-image">
+
+<h3>୨୧ Your Little Pastel Food Paradise ୨୧</h3>
+<p>Good food, golden lights &amp; beautiful memories.</p>
+<p class="gold">♡ Eat • Enjoy • Repeat ♡</p>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about" class="pink">
+<h2>About Our Food Street ♡</h2>
+<p>Meal Town is your happy place for amazing food,<br>
+beautiful moments and unforgettable flavours.</p>
+
+<p>୨୧ 10 unique food courts • Endless flavours • One lovely destination ୨୧</p>
+<hr>
+<p class="gold">♡ Made for foodies, dreamers and dessert lovers ♡</p>
+</section>
+
+<!-- FOOD COURTS -->
+
+<section id="food" class="cream">
+<h2>Our 10 Food Courts 🍴</h2>
+<p>Pick your favourite corner and explore its menu!</p>
+<p class="gold">✧･ﾟ: *✧･ﾟ:* *:･ﾟ✧*:･ﾟ✧</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍕 Pizza Palace</h3>
+<p>Fresh, cheesy and delicious!</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Margherita ₹149<br>Farmhouse ₹229<br>Peri Peri ₹249<br>Four Cheese ₹279<br>Garlic Bread ₹99</p></details>
+</div>
+
+<div class="card">
+<h3>🍔 Burger Barn</h3>
+<p>Burgers made with love.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Classic Burger ₹99<br>Cheese Burger ₹139<br>Crispy Burger ₹149<br>Double Patty ₹179<br>Loaded Fries ₹149</p></details>
+</div>
+
+<div class="card">
+<h3>🍜 Noodle Nest</h3>
+<p>A bowl full of happiness!</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Hakka Noodles ₹139<br>Schezwan Noodles ₹159<br>Chicken Noodles ₹189<br>Chilli Garlic Noodles ₹149<br>Spring Rolls ₹119</p></details>
+</div>
+
+<div class="card">
+<h3>🌮 Taco Town</h3>
+<p>Mexican magic in every bite.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Veg Tacos ₹129<br>Cheese Tacos ₹159<br>Bean Tacos ₹149<br>Salsa Nachos ₹119<br>Quesadilla ₹189</p></details>
+</div>
+
+<div class="card">
+<h3>🍰 Dessert Dreams</h3>
+<p>Sweet dreams come true!</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Lava Cake ₹129<br>Brownie Sundae ₹159<br>Cheesecake ₹179<br>Chocolate Mousse ₹119<br>Belgian Waffle ₹149</p></details>
+</div>
+
+<div class="card">
+<h3>☕ Coffee Cabin</h3>
+<p>Sip, relax and repeat.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Cappuccino ₹119<br>Latte ₹129<br>Mocha ₹149<br>Cold Coffee ₹129<br>Caramel Frappe ₹169</p></details>
+</div>
+
+<div class="card">
+<h3>🥗 Fresh Bites</h3>
+<p>Freshness in every bowl.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Caesar Salad ₹179<br>Buddha Bowl ₹199<br>Paneer Bowl ₹219<br>Avocado Toast ₹179<br>Fruit Bowl ₹129</p></details>
+</div>
+
+<div class="card">
+<h3>🧁 Sweet Treats</h3>
+<p>Little bites of sweetness.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Cupcake ₹79<br>Red Velvet ₹99<br>Croissant ₹119<br>Muffin ₹99<br>Donut ₹89</p></details>
+</div>
+
+<div class="card">
+<h3>🍵 Chai Junction</h3>
+<p>Chai, chats and good times.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Masala Chai ₹30<br>Ginger Chai ₹40<br>Elaichi Chai ₹40<br>Cutting Chai ₹25<br>Bun Maska ₹69<br>Samosa ₹35</p></details>
+</div>
+
+<div class="card">
+<h3>🍛 Spice Corner</h3>
+<p>Desi flavours, endless love.</p>
+<details><summary>♡ VIEW MENU</summary>
+<p>Paneer Butter Masala ₹229<br>Butter Naan ₹49<br>Veg Biryani ₹179<br>Chole Bhature ₹149<br>Pav Bhaji ₹129</p></details>
+</div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="blue">
+<h2>The Meal Town Experience ✨</h2>
+
+<div class="cards">
+<div class="card">
+<h3>♡ 10 Food Courts</h3>
+<p>Something for every craving.</p>
+</div>
+
+<div class="card">
+<h3>✧ 50+ Dishes</h3>
+<p>Discover your next favourite.</p>
+</div>
+
+<div class="card">
+<h3>୨୧ Happy Moments</h3>
+<p>Food tastes better together!</p>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="lavender" id="reviews">
+<h2>Customer Love ♡</h2>
+
+<div class="cards">
+<div class="card">
+<p class="gold">★★★★★</p>
+<p>"Such a cute place with amazing food!"</p>
+</div>
+
+<div class="card">
+<p class="gold">★★★★★</p>
+<p>"Loved the desserts and the vibes!"</p>
+</div>
+
+<div class="card">
+<p class="gold">★★★★★</p>
+<p>"My new favourite food destination!"</p>
+</div>
+</div>
+
+<p>♡ Thank you for spreading the love ♡</p>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="pink">
+<h2>Let's Connect 💌</h2>
+<p>Have a question or want to say hello?</p>
+
+<form>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message" rows="4"></textarea><br>
+<button class="btn" type="button">Send Message ♡</button>
+</form>
+
+<hr>
+<p class="gold">✧ We'd love to hear from you! ✧</p>
+</section>
+
+<!-- ENDING -->
+
+<section class="beige">
+<h2>Little Moments, Big Memories ♡</h2>
+<p>Good food, good friends, beautiful memories.</p>
+<p>୨୧ Eat something delicious. Make someone smile. Repeat. ୨୧</p>
+<a class="btn" href="#home">Back to Top ↑</a>
+</section>
+
+<footer>
+<h2>♡ MEAL TOWN ♡</h2>
+<p>Made with love, sprinkled with happiness!</p>
+<p class="gold">✦ Eat • Smile • Repeat ✦</p>
+<hr>
+<p>© 2026 Meal Town | All things sweet &amp; delicious ♡</p>
+</footer>
+
+</body>
+</html>
+```
